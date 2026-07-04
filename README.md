@@ -76,7 +76,3 @@ habit-tree/
 - 不依赖后端服务器或数据库
 - 刷新页面不会白屏（数据自动从 localStorage 恢复）
 - 首页展示 AI 每周复盘、数据统计和习惯卡片
-
-## License
-
-MIT
